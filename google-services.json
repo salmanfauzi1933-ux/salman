@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "420929668043",
+    "project_id": "cukur-online",
+    "storage_bucket": "cukur-online.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:420929668043:android:7e208d75b9d597e2e02c4e",
+        "android_client_info": {
+          "package_name": "com.cukuronline.cukur_online"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCU7dmwFVblf0AFku155nlDxvRqf1xMLy8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
